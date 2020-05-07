@@ -15,7 +15,7 @@ L'application est développée en Java et le Framework Spring Boot. <br>
 ![Aboubakar](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/produitAjout%C3%A9.png)
 # Data validation <br>
 ![comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/validation_des_donn%C3%A9es.png)
-# We aime to personalize the delete View as we did before here : [Voir ce même projet en version JEE, Servlet, JSP et JDBC](https://github.com/AboubakarAhamada/GestionPrdouits_JEE_JDBC/wiki)
+# We could personalize the delete View as we did before here : [Voir ce même projet en version JEE, Servlet, JSP et JDBC](https://github.com/AboubakarAhamada/GestionPrdouits_JEE_JDBC/wiki)
 ![Ouzio](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/Suppression.png)
 # Now the product 'Appareil photo' has been deleted
 ![aboubakar](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/Apres%20suppresision.png)

@@ -9,6 +9,8 @@ Les images montrées ici sont à titre illustratif. Des modifications ont et aur
 ![login page](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/login.png)
 # Home page after successefuly login<br>
 ![Aboubakar Ahamada Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/home_page.png)
+# Search by keyword 
+![Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/search_by_keyword.png)
 # pagination<br>
 ![Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/pagination.png)
 # View to add a new product<br>

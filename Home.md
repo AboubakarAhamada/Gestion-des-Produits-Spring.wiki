@@ -6,7 +6,7 @@ L'application est développée en Java et le Framework Spring Boot. <br>
 # Home page after successefuly login<br>
 ![Aboubakar Ahamada Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/home_page.png)
 # Home page with pagination<br>
-![Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/home_page1.png)
+![Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/pagination.png)
 # View to add a new product<br>
 ![Ouzio](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/ajouterProduit.png)
 # View to Confirmation <br>

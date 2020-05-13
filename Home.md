@@ -2,6 +2,9 @@
 Dans cette page, vous trouvez quelques images de l'application en cours de développement. 
 L'application est développée en Java et le Framework Spring Boot. <br>
 Les images montrées ici sont à titre illustratif. Des modifications ont et auront lieu sur l'application.
+
+# Structure of project 
+![login page](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/structure.png)
 # Login page<br>
 ![login page](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/login.png)
 # Home page after successefuly login<br>

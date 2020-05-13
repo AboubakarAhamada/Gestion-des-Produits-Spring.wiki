@@ -1,11 +1,12 @@
 # Welcome to the Gestion-des-Produits-Spring wiki! <br>
 Dans cette page, vous trouvez quelques images de l'application en cours de développement. 
 L'application est développée en Java et le Framework Spring Boot. <br>
+Les images montrées ici sont à titre illustratif. Des modifications ont et auront lieu sur l'application.
 # Login page<br>
 ![login page](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/login.png)
 # Home page after successefuly login<br>
 ![Aboubakar Ahamada Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/home_page.png)
-# Home page with pagination<br>
+# pagination<br>
 ![Comores](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/pagination.png)
 # View to add a new product<br>
 ![Ouzio](https://github.com/AboubakarAhamada/Gestion-des-Produits-Spring/blob/master/ScreenShot/ajouterProduit.png)
